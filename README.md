@@ -14,6 +14,11 @@
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat&logo=claudecode&logoColor=white)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://gist.githubusercontent.com/keemtj/0ae281fbfd2de00bb06229c9a371e3ea/raw/card-dark.svg">
+  <img alt="tokenfire: Lv.3 Campfire, 85.7B tokens burned" src="https://gist.githubusercontent.com/keemtj/0ae281fbfd2de00bb06229c9a371e3ea/raw/card-light.svg">
+</picture>
+
 #### Apps
 
 **[왁뿌볼 뿌수기](https://minion.toss.im/jQdq6ow5)** — 앱인토스 미니앱, 설치 없이 토스에서 바로 실행됩니다
