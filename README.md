@@ -27,7 +27,5 @@
 [Blog](https://keemtj.me) — 해결책보다 그 해결책에 도달한 과정을 씁니다<br />
 [keemgreat@gmail.com](mailto:keemgreat@gmail.com)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://gist.githubusercontent.com/keemtj/0ae281fbfd2de00bb06229c9a371e3ea/raw/scene-card-dark.svg">
-  <img alt="tokenfire: Lv.6 Beaconfire, 85,947,277,800 tokens burned" src="https://gist.githubusercontent.com/keemtj/0ae281fbfd2de00bb06229c9a371e3ea/raw/scene-card-light.svg">
-</picture>
+[![tokenfire: Lv.6 Beaconfire, 86,793,877,255 tokens burned](https://gist.githubusercontent.com/keemtj/0ae281fbfd2de00bb06229c9a371e3ea/raw/scene-card-light.svg#gh-light-mode-only)](https://github.com/keemtj/tokenfire)
+[![tokenfire: Lv.6 Beaconfire, 86,793,877,255 tokens burned](https://gist.githubusercontent.com/keemtj/0ae281fbfd2de00bb06229c9a371e3ea/raw/scene-card-dark.svg#gh-dark-mode-only)](https://github.com/keemtj/tokenfire)
