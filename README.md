@@ -14,10 +14,9 @@
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat&logo=claudecode&logoColor=white)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://gist.githubusercontent.com/keemtj/0ae281fbfd2de00bb06229c9a371e3ea/raw/card-dark.svg">
-  <img alt="tokenfire: Lv.3 Campfire, 85.7B tokens burned" src="https://gist.githubusercontent.com/keemtj/0ae281fbfd2de00bb06229c9a371e3ea/raw/card-light.svg">
-</picture>
+#### Open Source
+
+**[tokenfire](https://github.com/keemtj/tokenfire)** — AI 코딩 토큰 사용량을 GitHub 프로필에 움직이는 도트 배지로 보여 주는 CLI
 
 #### Apps
 
@@ -27,3 +26,8 @@
 
 [Blog](https://keemtj.me) — 해결책보다 그 해결책에 도달한 과정을 씁니다<br />
 [keemgreat@gmail.com](mailto:keemgreat@gmail.com)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://gist.githubusercontent.com/keemtj/0ae281fbfd2de00bb06229c9a371e3ea/raw/scene-card-dark.svg">
+  <img alt="tokenfire: Lv.6 Beaconfire, 85,947,277,800 tokens burned" src="https://gist.githubusercontent.com/keemtj/0ae281fbfd2de00bb06229c9a371e3ea/raw/scene-card-light.svg">
+</picture>
