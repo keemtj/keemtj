@@ -1,9 +1,9 @@
-### 김태진 · Frontend Developer
+### Taejin Kim · Frontend Developer
 
-웹과 인앱 웹뷰를 중심으로 모바일 앱과 데스크톱 앱까지 만듭니다<br />
-요구사항에 적혀 있지 않은 문제까지 찾아 개선하는 것을 좋아합니다
+I build for the web and in-app webviews, and also ship mobile and desktop apps<br />
+I like finding and fixing problems that were never written into the requirements
 
-(주)똑똑한개발자 · 2021.12 ~ 현재
+Toktokhan.dev · Dec 2021 – Present
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
@@ -16,16 +16,15 @@
 
 #### Open Source
 
-**[tokenfire](https://github.com/keemtj/tokenfire)** — AI 코딩 토큰 사용량을 GitHub 프로필에 움직이는 도트 배지로 보여 주는 CLI
+**[tokenfire](https://github.com/keemtj/tokenfire)** — A CLI that shows your AI coding token usage as an animated pixel-art badge on your GitHub profile
 
 #### Apps
 
-**[왁뿌볼 뿌수기](https://minion.toss.im/jQdq6ow5)** — 앱인토스 미니앱, 설치 없이 토스에서 바로 실행됩니다
+**[왁뿌볼 뿌수기 (Wakppuball Smash)](https://minion.toss.im/jQdq6ow5)** — An Apps in Toss mini app that runs right inside Toss, no install needed
 
 #### Contact
 
-[Blog](https://keemtj.me) — 해결책보다 그 해결책에 도달한 과정을 씁니다<br />
+[Blog](https://keemtj.me) — I write about how I got to a solution, not just the solution itself<br />
 [keemgreat@gmail.com](mailto:keemgreat@gmail.com)
 
-[![tokenfire: Lv.6 Beaconfire, 86,793,877,255 tokens burned](https://gist.githubusercontent.com/keemtj/0ae281fbfd2de00bb06229c9a371e3ea/raw/scene-card-light.svg#gh-light-mode-only)](https://github.com/keemtj/tokenfire)
-[![tokenfire: Lv.6 Beaconfire, 86,793,877,255 tokens burned](https://gist.githubusercontent.com/keemtj/0ae281fbfd2de00bb06229c9a371e3ea/raw/scene-card-dark.svg#gh-dark-mode-only)](https://github.com/keemtj/tokenfire)
+[![tokenfire: Lv.6 Beaconfire, 86,793,877,255 tokens burned](https://gist.githubusercontent.com/keemtj/0ae281fbfd2de00bb06229c9a371e3ea/raw/scene-card-dynamic.svg)](https://github.com/keemtj/tokenfire)
